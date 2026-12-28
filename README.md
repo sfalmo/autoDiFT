@@ -3,7 +3,7 @@
 This repository supplements the following publication:
 
 **Automatic differentiation in classical density functional theory: Techniques, tools, and tricks of the trade**  
-*Florian Sammüller; to be published.*
+*Florian Sammüller; [arXiv:2312.04681](https://arxiv.org/abs/2312.04681).*
 
 
 ## Instructions
